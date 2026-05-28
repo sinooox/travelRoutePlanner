@@ -1,0 +1,2 @@
+PNG 1024×1024 — только механический растр того же SVG, что в travel.imageset/travel.svg
+(qlmanage -t -s 1024), без правки контура. Исходник SVG — см. travel.imageset/SOURCE.txt

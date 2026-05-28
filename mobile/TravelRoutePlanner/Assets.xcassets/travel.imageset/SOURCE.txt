@@ -1,0 +1,5 @@
+Исходник (SVG с gstatic, без правок): 
+https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/travel/default/24px.svg
+
+Растры travel@1x/@2x/@3x — только механический рендер этого SVG (qlmanage -s 24/48/72),
+так как UIImage(named:)/симулятор с одним лишь SVG в каталоге не всегда находит ресурс.

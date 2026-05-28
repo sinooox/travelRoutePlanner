@@ -1,0 +1,11 @@
+.build
+.git
+.gitignore
+.DS_Store
+.env
+.swiftpm
+.vscode
+*.xcodeproj
+docker-compose.yml
+Dockerfile
+README.md
